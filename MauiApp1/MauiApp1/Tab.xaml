@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Shell.NavBarIsVisible="False"
+    BackgroundColor="Blue"
+    Shell.BackgroundColor="Blue"
+    x:Class="MauiApp1.Tab">
+    <ContentPage.Content>
+        <Grid
+            x:Name="GridWithNoneSafeAreaEdges"
+            SafeAreaEdges="None"
+            RowDefinitions="Auto,*">
+            <VerticalStackLayout>
+                <Label
+                    VerticalOptions="Center"
+                    HorizontalOptions="Center"
+                    Text="Some header"/>
+                <Button
+                    Text="Push next page"
+                    Clicked="Button_OnClicked"/>
+            </VerticalStackLayout>
+            <Grid
+                Grid.Row="1">
+                <ScrollView>
+                    <VerticalStackLayout>
+                        <BoxView
+                            HeightRequest="1500"
+                            Color="Green"/>
+                    </VerticalStackLayout>
+                </ScrollView>
+            </Grid>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>
